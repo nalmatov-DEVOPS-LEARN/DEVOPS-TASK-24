@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+data:
+  AWS_REGION: "ap-southeast-1"
+  KEY_NAME: "devops-key"
+  SG_ID: "sg-05d5a1ff36c434137"
+  AMI_ID: "ami-0933f1385008d33c4"
+  POSTGRES_HOST: "pg-db"
